@@ -1,0 +1,7 @@
+badge.ld
+badge.elf
+badge.bin
+badge.hex
+__pycache__/
+.vscode/
+.idea/
